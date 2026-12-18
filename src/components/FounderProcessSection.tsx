@@ -36,7 +36,7 @@ export default function FounderProcessSection() {
                 <img
                   src="/images/founder-atul.jpg"
                   alt="Atul, Founder and Lead Web Developer at WebCraft"
-                  className="h-full w-full object-cover"
+                  className="h-full w-full object-cover object-top"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#06080d] via-transparent to-transparent" />
                 <div className="absolute bottom-4 left-4 right-4 rounded-2xl border border-white/15 bg-black/75 p-4 backdrop-blur-md">
