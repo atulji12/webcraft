@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+    --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    --bg-canvas: #06080d;
+    --bg-surface: #0d111a;
+    --bg-elevated: #131926;
+    --accent-gold: #f5b855;
+    --accent-whatsapp: #25d366;
+    --accent-emerald: #10b981;
+    --text-primary: #f5f7fa;
+    --text-muted: #9aa4b8;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #06080d;
+    color: #f5f7fa;
+  }
+
+  body {
+    background-color: #06080d;
+    color: #f5f7fa;
+    overflow-x: hidden;
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.bg-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
