@@ -1,49 +1,74 @@
 @import "tailwindcss";
 
-@layer base {
-  :root {
-    --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
-    --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
-    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
-    --bg-canvas: #06080d;
-    --bg-surface: #0d111a;
-    --bg-elevated: #131926;
-    --accent-gold: #f5b855;
-    --accent-whatsapp: #25d366;
-    --accent-emerald: #10b981;
-    --text-primary: #f5f7fa;
-    --text-muted: #9aa4b8;
-  }
-
-  html {
-    scroll-behavior: smooth;
-    background-color: #06080d;
-    color: #f5f7fa;
-  }
-
-  body {
-    background-color: #06080d;
-    color: #f5f7fa;
-    overflow-x: hidden;
-  }
+@theme inline {
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
 }
 
-@keyframes floatSlow {
-  0%, 100% {
-    transform: translateY(0px);
-  }
-  50% {
-    transform: translateY(-6px);
-  }
+html {
+  scroll-behavior: smooth;
+  background-color: #05070e;
+  color: #f4f7ff;
 }
 
-.animate-float-slow {
-  animation: floatSlow 6s ease-in-out infinite;
+body {
+  background-color: #05070e;
+  color: #f4f7ff;
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
 }
 
-.bg-grid-pattern {
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+}
+
+.glass-card {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.055) 0%,
+    rgba(255, 255, 255, 0.018) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.text-gradient {
+  background: linear-gradient(95deg, #60a5fa 0%, #22d3ee 48%, #a855f7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-agency-grid {
   background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
-  background-size: 48px 48px;
+    linear-gradient(to right, rgba(59, 130, 246, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(139, 92, 246, 0.06) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+@keyframes wc-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+
+.wc-whatsapp-pulse {
+  animation: wc-pulse 2.6s ease-out infinite;
+}
+
+::selection {
+  background-color: #3b82f6;
+  color: #ffffff;
 }

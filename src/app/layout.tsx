@@ -1,10 +1,47 @@
 import type { Metadata } from "next";
+import { Space_Grotesk, Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import { WEBCRAFT } from "@/data/webcraft";
+
+const spaceGrotesk = Space_Grotesk({
+  subsets: ["latin"],
+  variable: "--font-space-grotesk",
+  display: "swap",
+});
+
+const plusJakarta = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  variable: "--font-jakarta",
+  display: "swap",
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: "--font-jetbrains",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
-  title: "WebCraft by Atul | Bespoke Web Development Studio",
+  title: `${WEBCRAFT.name} | Websites, Ads, Social Media & Digital Growth`,
   description:
-    "WebCraft designs and builds high-converting custom websites, e-commerce stores, and web applications for growing businesses. Direct founder collaboration with Atul on WhatsApp (8288837976).",
+    "WebCraft by Atul — premium web development, Google Ads, Meta Ads, Instagram management, Google Business Profile optimization, and SEO services. Explore 12+ live client websites.",
+  keywords: [
+    "WebCraft by Atul",
+    "Web Developer India",
+    "Digital Marketing Agency",
+    "Google Ads Management",
+    "Meta Ads",
+    "Instagram Management",
+    "Google Business Profile Optimization",
+    "SEO Services",
+    "Next.js Portfolio",
+  ],
+  openGraph: {
+    title: `${WEBCRAFT.name} | Build Your Brand. Grow Your Business. Go Digital.`,
+    description: WEBCRAFT.tagline,
+    url: WEBCRAFT.websiteUrl,
+    type: "website",
+  },
 };
 
 export default function RootLayout({
@@ -13,20 +50,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
-        <link
-          href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
-          rel="stylesheet"
-        />
-      </head>
-      <body className="font-sans antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+    <html
+      lang="en"
+      className={`${spaceGrotesk.variable} ${plusJakarta.variable} ${jetbrainsMono.variable}`}
+    >
+      <body className="antialiased bg-[#05070e] text-[#f4f7ff] overflow-x-hidden">
         {children}
       </body>
     </html>
