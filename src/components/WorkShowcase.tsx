@@ -1,7 +1,9 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import { PROJECTS, ProjectItem } from "@/data/siteData";
+import PortfolioGallery from "./PortfolioGallery";
 import { ArrowRightIcon, CloseIcon, WhatsAppIcon, buildWhatsAppUrl } from "./Icons";
 
 const CATEGORIES = ["All", "Business", "E-Commerce", "SaaS & Apps"] as const;
@@ -109,6 +111,34 @@ export default function WorkShowcase() {
               </div>
             </article>
           ))}
+        </div>
+
+        {/* Live Client Portfolio (12 Deployed Websites) */}
+        <div className="mt-20 border-t border-white/10 pt-16">
+          <div className="mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
+              <span className="font-[family-name:var(--font-mono)] text-xs uppercase tracking-[0.2em] text-amber-400">
+                12 Live Launches
+              </span>
+              <h3 className="mt-2 font-[family-name:var(--font-display)] text-2xl font-bold text-white sm:text-3xl">
+                Live Client Websites Portfolio
+              </h3>
+              <p className="mt-2 max-w-xl text-sm text-slate-400">
+                Explore real deployed websites across dental clinics, hospitals,
+                luxury weddings, catering, and fitness studios.
+              </p>
+            </div>
+
+            <Link
+              href="/portfolio"
+              className="inline-flex shrink-0 items-center gap-2 rounded-full border border-amber-400/50 bg-amber-400/10 px-5 py-2.5 text-xs font-semibold text-amber-300 transition hover:bg-amber-400 hover:text-slate-950"
+            >
+              <span>Shareable Portfolio Page</span>
+              <ArrowRightIcon className="h-4 w-4" />
+            </Link>
+          </div>
+
+          <PortfolioGallery />
         </div>
       </div>
 
