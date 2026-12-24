@@ -227,6 +227,107 @@ export const WORK_PROCESS = [
 ];
 
 /**
+ * Editable New Year promotional campaign configuration & website packages.
+ * Update the badge, subtitle, prices, or features here anytime for future campaigns.
+ */
+export const PRICING_CAMPAIGN = {
+  eyebrow: "Website Packages",
+  offerBadge: "NEW YEAR SPECIAL OFFER 2027",
+  limitedLabel: "Limited Period Offer",
+  headingPrefix: "Transparent Pricing for",
+  headingHighlight: "Real Business Growth",
+  subtitle: "Give Your Business a Digital Upgrade This New Year!",
+  customNote:
+    "Note: Domain registration and hosting charges are separate. Final pricing may vary depending on custom requirements and additional functionality.",
+  customCtaLabel: "Contact Us for Custom Requirements",
+  customCtaMessage:
+    "Hello Atul! I visited WebCraft by Atul and would like to discuss custom website requirements under the New Year Special Offer 2027.",
+} as const;
+
+export interface WebsitePackage {
+  id: string;
+  name: string;
+  regularPrice: number;
+  offerPrice: number;
+  badge?: string;
+  recommended?: boolean;
+  tagline: string;
+  features: string[];
+  ctaLabel: string;
+  whatsappMessage: string;
+}
+
+export const WEBSITE_PACKAGES: WebsitePackage[] = [
+  {
+    id: "business-starter",
+    name: "Business Starter",
+    regularPrice: 9999,
+    offerPrice: 6999,
+    tagline:
+      "Ideal for local businesses and professionals launching a clean online presence.",
+    features: [
+      "One-page professional business website.",
+      "About section.",
+      "Services section.",
+      "Contact information.",
+      "WhatsApp integration.",
+      "Mobile responsive design.",
+      "Professional layout.",
+    ],
+    ctaLabel: "Get Started",
+    whatsappMessage:
+      "Hello Atul! I'm interested in the Business Starter package (New Year Offer Price: ₹6,999, Regular: ₹9,999) from WebCraft by Atul. Please share the next steps to get started.",
+  },
+  {
+    id: "business-growth",
+    name: "Business Growth",
+    regularPrice: 15999,
+    offerPrice: 11999,
+    badge: "Recommended",
+    recommended: true,
+    tagline:
+      "A complete multi-page business website built to showcase your brand and capture enquiries.",
+    features: [
+      "Up to 5 website pages.",
+      "Home page.",
+      "About Us page.",
+      "Services / Products page.",
+      "Gallery / Portfolio.",
+      "Contact page.",
+      "WhatsApp integration.",
+      "Enquiry form.",
+      "Mobile responsive design.",
+      "Basic on-page SEO setup.",
+    ],
+    ctaLabel: "Choose Growth Plan",
+    whatsappMessage:
+      "Hello Atul! I'd like to choose the Business Growth plan (New Year Offer Price: ₹11,999, Regular: ₹15,999) from WebCraft by Atul. Please share details to get started.",
+  },
+  {
+    id: "business-pro",
+    name: "Business Pro",
+    regularPrice: 24999,
+    offerPrice: 19999,
+    tagline:
+      "Tailored, custom-designed solution for growing businesses with specific requirements.",
+    features: [
+      "Custom-designed professional website.",
+      "Advanced business presentation.",
+      "Services and product presentation.",
+      "Lead capture and enquiry system.",
+      "Advanced WhatsApp integration.",
+      "Additional integrations as per requirements.",
+      "Mobile responsive design.",
+      "Basic SEO setup.",
+      "Custom functionality according to project scope.",
+    ],
+    ctaLabel: "Get Custom Quote",
+    whatsappMessage:
+      "Hello Atul! I'm interested in the Business Pro package (New Year Offer Price: ₹19,999, Regular: ₹24,999) from WebCraft by Atul and would like a custom quote for my requirements.",
+  },
+];
+
+/**
  * Editable testimonials data — replace placeholders with verified client feedback.
  */
 export const EDITABLE_TESTIMONIALS = [

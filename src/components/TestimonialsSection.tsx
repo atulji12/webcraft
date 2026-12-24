@@ -11,8 +11,8 @@ export function TestimonialsSection() {
   const current = EDITABLE_TESTIMONIALS[idx];
 
   return (
-    <section className="py-24 sm:py-28">
-      <div className="mx-auto max-w-4xl px-5 sm:px-8 text-center">
+    <section className="overflow-x-clip py-20 sm:py-28">
+      <div className="mx-auto max-w-4xl px-4 text-center sm:px-8">
         <Reveal>
           <span className="font-mono text-xs uppercase tracking-[0.22em] text-cyan-300">
             Testimonials · Editable Placeholder

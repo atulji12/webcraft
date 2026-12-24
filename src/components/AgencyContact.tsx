@@ -43,13 +43,13 @@ export function AgencyContact() {
   };
 
   return (
-    <section id="contact" className="relative py-24 sm:py-28">
+    <section id="contact" className="relative overflow-x-clip py-20 sm:py-28">
       <div
-        className="pointer-events-none absolute inset-x-0 bottom-0 h-[380px] bg-gradient-to-t from-blue-600/15 via-purple-600/10 to-transparent blur-[100px]"
+        className="pointer-events-none absolute inset-x-0 bottom-0 h-[280px] bg-gradient-to-t from-blue-600/15 via-purple-600/10 to-transparent blur-[90px] sm:h-[380px] sm:blur-[100px]"
         aria-hidden="true"
       />
 
-      <div className="relative z-10 mx-auto grid max-w-7xl items-start gap-12 px-5 sm:px-8 lg:grid-cols-12">
+      <div className="relative z-10 mx-auto grid max-w-7xl items-start gap-12 px-4 sm:px-8 lg:grid-cols-12">
         <Reveal className="lg:col-span-5 space-y-6">
           <span className="font-mono text-xs uppercase tracking-[0.22em] text-cyan-300">
             Contact &amp; Lead Generation

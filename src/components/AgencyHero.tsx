@@ -12,19 +12,19 @@ export function AgencyHero() {
       {/* Ambient Glowing Orbs & Grid */}
       <div className="pointer-events-none absolute inset-0 bg-agency-grid opacity-70" aria-hidden="true" />
       <div
-        className="pointer-events-none absolute -top-24 -left-24 h-[460px] w-[460px] rounded-full bg-blue-600/25 blur-[140px]"
+        className="pointer-events-none absolute -top-20 -left-20 h-[280px] w-[280px] rounded-full bg-blue-600/25 blur-[110px] sm:-top-24 sm:-left-24 sm:h-[460px] sm:w-[460px] sm:blur-[140px]"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute top-1/4 right-0 h-[440px] w-[440px] rounded-full bg-purple-600/25 blur-[140px]"
+        className="pointer-events-none absolute top-1/4 right-0 h-[260px] w-[260px] rounded-full bg-purple-600/25 blur-[110px] sm:h-[440px] sm:w-[440px] sm:blur-[140px]"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute bottom-0 left-1/3 h-[340px] w-[340px] rounded-full bg-cyan-500/20 blur-[120px]"
+        className="pointer-events-none absolute bottom-0 left-1/4 h-[220px] w-[220px] rounded-full bg-cyan-500/20 blur-[100px] sm:left-1/3 sm:h-[340px] sm:w-[340px] sm:blur-[120px]"
         aria-hidden="true"
       />
 
-      <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-10">
+      <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-8 lg:grid-cols-12 lg:gap-10">
         {/* Left Copy */}
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -32,8 +32,8 @@ export function AgencyHero() {
           transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
           className="lg:col-span-6"
         >
-          <div className="inline-flex items-center gap-2 rounded-full border border-cyan-400/35 bg-cyan-400/10 px-4 py-1.5 font-mono text-[11px] font-medium uppercase tracking-[0.16em] text-cyan-200">
-            <Sparkles className="h-3.5 w-3.5 text-cyan-300" />
+          <div className="inline-flex max-w-full flex-wrap items-center gap-2 rounded-full border border-cyan-400/35 bg-cyan-400/10 px-3.5 py-1.5 font-mono text-[10px] font-medium uppercase tracking-[0.12em] text-cyan-200 sm:px-4 sm:text-[11px] sm:tracking-[0.16em]">
+            <Sparkles className="h-3.5 w-3.5 shrink-0 text-cyan-300" />
             <span>WebCraft by Atul · Digital Growth Agency</span>
           </div>
 
@@ -79,20 +79,20 @@ export function AgencyHero() {
           <div className="relative mx-auto max-w-lg lg:max-w-none">
             {/* Main Website Interface Card */}
             <div className="glass-card rounded-3xl p-4 shadow-[0_28px_80px_rgba(0,0,0,0.55)]">
-              <div className="flex items-center justify-between border-b border-white/10 pb-3">
-                <div className="flex items-center gap-1.5">
+              <div className="flex items-center justify-between gap-2 border-b border-white/10 pb-3">
+                <div className="flex shrink-0 items-center gap-1.5">
                   <span className="h-2.5 w-2.5 rounded-full bg-rose-400/80" />
                   <span className="h-2.5 w-2.5 rounded-full bg-amber-300/80" />
                   <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/80" />
                 </div>
-                <div className="inline-flex items-center gap-1.5 rounded-md border border-white/10 bg-black/40 px-3 py-1 font-mono text-[10px] text-cyan-200">
-                  <Globe className="h-3 w-3" />
-                  <span>webcraft-fawn-eta.vercel.app</span>
+                <div className="inline-flex min-w-0 items-center gap-1.5 rounded-md border border-white/10 bg-black/40 px-2.5 py-1 font-mono text-[10px] text-cyan-200 sm:px-3">
+                  <Globe className="h-3 w-3 shrink-0" />
+                  <span className="truncate">webcraft-fawn-eta.vercel.app</span>
                 </div>
               </div>
 
-              <div className="mt-4 grid grid-cols-12 gap-3">
-                <div className="col-span-7 rounded-2xl border border-blue-400/20 bg-gradient-to-br from-blue-600/25 via-indigo-900/40 to-purple-900/40 p-5">
+              <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-12">
+                <div className="rounded-2xl border border-blue-400/20 bg-gradient-to-br from-blue-600/25 via-indigo-900/40 to-purple-900/40 p-5 sm:col-span-7">
                   <span className="font-mono text-[10px] uppercase tracking-widest text-cyan-300">
                     Next.js Flagship
                   </span>
@@ -110,7 +110,7 @@ export function AgencyHero() {
                 </div>
 
                 {/* Ads Dashboard Mini Panel */}
-                <div className="col-span-5 rounded-2xl border border-cyan-400/20 bg-[#0b1222]/90 p-4">
+                <div className="rounded-2xl border border-cyan-400/20 bg-[#0b1222]/90 p-4 sm:col-span-5">
                   <div className="flex items-center justify-between">
                     <BarChart3 className="h-4 w-4 text-cyan-300" />
                     <span className="rounded bg-emerald-400/15 px-1.5 py-0.5 font-mono text-[9px] text-emerald-300">
@@ -136,7 +136,7 @@ export function AgencyHero() {
               </div>
 
               {/* Lower Social & SEO Strip */}
-              <div className="mt-3 grid grid-cols-2 gap-3">
+              <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
                 <div className="flex items-center gap-3 rounded-2xl border border-purple-400/20 bg-purple-500/10 p-3.5">
                   <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-fuchsia-500 to-purple-600 text-white">
                     <InstagramSvg className="h-4 w-4" />

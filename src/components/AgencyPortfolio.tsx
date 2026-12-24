@@ -112,13 +112,13 @@ export function AgencyPortfolio({
   }, [active]);
 
   return (
-    <section id="portfolio" className="relative py-24 sm:py-28">
+    <section id="portfolio" className="relative overflow-x-clip py-20 sm:py-28">
       <div
-        className="pointer-events-none absolute left-0 top-1/4 h-[420px] w-[420px] rounded-full bg-blue-600/15 blur-[140px]"
+        className="pointer-events-none absolute left-0 top-1/4 h-[260px] w-[260px] rounded-full bg-blue-600/15 blur-[110px] sm:h-[420px] sm:w-[420px] sm:blur-[140px]"
         aria-hidden="true"
       />
 
-      <div className="mx-auto max-w-7xl px-5 sm:px-8">
+      <div className="mx-auto max-w-7xl px-4 sm:px-8">
         {showHeading && (
           <Reveal className="mb-12 flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
             <div className="max-w-2xl">
@@ -187,17 +187,17 @@ export function AgencyPortfolio({
                 className="glass-card group flex flex-col overflow-hidden rounded-3xl transition-all duration-300 hover:-translate-y-1 hover:border-cyan-400/45"
               >
                 {/* Browser Frame Header */}
-                <div className="flex items-center justify-between gap-2 border-b border-white/10 bg-[#0b1020]/90 px-4 py-2.5">
-                  <div className="flex items-center gap-1.5" aria-hidden="true">
+                <div className="flex min-w-0 items-center justify-between gap-2 border-b border-white/10 bg-[#0b1020]/90 px-4 py-2.5">
+                  <div className="flex shrink-0 items-center gap-1.5" aria-hidden="true">
                     <span className="h-2.5 w-2.5 rounded-full bg-rose-400/80" />
                     <span className="h-2.5 w-2.5 rounded-full bg-amber-300/80" />
                     <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/80" />
                   </div>
-                  <span className="truncate rounded-md border border-white/10 bg-black/40 px-2.5 py-0.5 font-mono text-[10px] text-slate-300">
+                  <span className="min-w-0 truncate rounded-md border border-white/10 bg-black/40 px-2.5 py-0.5 font-mono text-[10px] text-slate-300">
                     {project.domain}
                   </span>
                   {project.featured && (
-                    <span className="rounded bg-cyan-400/15 px-1.5 py-0.5 font-mono text-[9px] font-semibold uppercase text-cyan-300">
+                    <span className="shrink-0 rounded bg-cyan-400/15 px-1.5 py-0.5 font-mono text-[9px] font-semibold uppercase text-cyan-300">
                       Featured
                     </span>
                   )}

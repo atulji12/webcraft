@@ -7,8 +7,8 @@ import { FacebookSvg, InstagramSvg, WhatsAppSvg } from "./AgencyWhatsApp";
 
 export function AgencyFooter() {
   return (
-    <footer className="border-t border-white/10 bg-[#04060b] pt-16 pb-10">
-      <div className="mx-auto max-w-7xl px-5 sm:px-8">
+    <footer className="overflow-x-clip border-t border-white/10 bg-[#04060b] pt-16 pb-10">
+      <div className="mx-auto max-w-7xl px-4 sm:px-8">
         <div className="grid grid-cols-1 gap-10 border-b border-white/10 pb-12 md:grid-cols-2 lg:grid-cols-12">
           <div className="space-y-4 lg:col-span-4">
             <AgencyLogo />
@@ -50,6 +50,7 @@ export function AgencyFooter() {
               <li><Link href="/" className="hover:text-white">Home</Link></li>
               <li><Link href="/#about" className="hover:text-white">About Atul</Link></li>
               <li><Link href="/#services" className="hover:text-white">Services</Link></li>
+              <li><Link href="/pricing" className="hover:text-white">Pricing</Link></li>
               <li><Link href="/portfolio" className="hover:text-white">Portfolio</Link></li>
               <li><Link href="/#marketing" className="hover:text-white">Marketing</Link></li>
               <li><Link href="/#contact" className="hover:text-white">Contact</Link></li>

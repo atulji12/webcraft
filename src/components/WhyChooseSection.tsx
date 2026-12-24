@@ -17,8 +17,8 @@ const ICONS = [Palette, Wallet, Smartphone, Target, MessageCircle, ShieldCheck];
 
 export function WhyChooseSection() {
   return (
-    <section className="py-24 sm:py-28">
-      <div className="mx-auto max-w-7xl px-5 sm:px-8">
+    <section className="overflow-x-clip py-20 sm:py-28">
+      <div className="mx-auto max-w-7xl px-4 sm:px-8">
         <Reveal className="mx-auto mb-14 max-w-2xl text-center">
           <span className="font-mono text-xs uppercase tracking-[0.22em] text-cyan-300">
             Why Choose WebCraft?

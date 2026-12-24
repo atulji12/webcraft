@@ -7,8 +7,8 @@ import { WhatsAppSvg } from "./AgencyWhatsApp";
 
 export function AgencyAbout() {
   return (
-    <section id="about" className="relative py-24 sm:py-28">
-      <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16">
+    <section id="about" className="relative overflow-x-clip py-20 sm:py-28">
+      <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-8 lg:grid-cols-12 lg:gap-16">
         <Reveal className="lg:col-span-5">
           <div className="relative mx-auto max-w-sm">
             <div

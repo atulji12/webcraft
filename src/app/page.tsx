@@ -2,6 +2,7 @@ import { AgencyNavbar } from "@/components/AgencyNavbar";
 import { AgencyHero } from "@/components/AgencyHero";
 import { AgencyAbout } from "@/components/AgencyAbout";
 import { AgencyServices } from "@/components/AgencyServices";
+import { AgencyPricing } from "@/components/AgencyPricing";
 import { AgencyPortfolio } from "@/components/AgencyPortfolio";
 import { MarketingShowcase } from "@/components/MarketingShowcase";
 import { WhyChooseSection } from "@/components/WhyChooseSection";
@@ -15,10 +16,11 @@ export default function HomePage() {
   return (
     <>
       <AgencyNavbar />
-      <main>
+      <main className="w-full overflow-x-clip">
         <AgencyHero />
         <AgencyAbout />
         <AgencyServices />
+        <AgencyPricing />
         <AgencyPortfolio />
         <MarketingShowcase />
         <WhyChooseSection />

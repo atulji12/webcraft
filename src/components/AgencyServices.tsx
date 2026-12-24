@@ -26,13 +26,13 @@ const ICON_MAP: Record<AgencyService["iconKey"], React.ComponentType<{ className
 
 export function AgencyServices() {
   return (
-    <section id="services" className="relative py-24 sm:py-28">
+    <section id="services" className="relative overflow-x-clip py-20 sm:py-28">
       <div
-        className="pointer-events-none absolute right-0 top-1/3 h-[420px] w-[420px] rounded-full bg-purple-600/15 blur-[140px]"
+        className="pointer-events-none absolute right-0 top-1/3 h-[260px] w-[260px] rounded-full bg-purple-600/15 blur-[110px] sm:h-[420px] sm:w-[420px] sm:blur-[140px]"
         aria-hidden="true"
       />
 
-      <div className="mx-auto max-w-7xl px-5 sm:px-8">
+      <div className="mx-auto max-w-7xl px-4 sm:px-8">
         <Reveal className="mx-auto mb-14 max-w-2xl text-center">
           <span className="font-mono text-xs uppercase tracking-[0.22em] text-cyan-300">
             My Services

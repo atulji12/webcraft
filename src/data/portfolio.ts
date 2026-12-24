@@ -35,6 +35,19 @@ export const PORTFOLIO_FILTER_CATEGORIES: PortfolioFilterCategory[] = [
  */
 export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
   {
+    id: "shiv-shambhu-property-advisor",
+    name: "Shiv Shambhu Property Advisor",
+    url: "https://shiv-shambhu-property-advisor.vercel.app/",
+    domain: "shiv-shambhu-property-advisor.vercel.app",
+    category: "Business Websites",
+    description:
+      "Premium navy-blue and gold real estate website for Ludhiana with live property filters, multi-photo detail galleries, Google Maps, WhatsApp integration, and an SQLite-powered admin dashboard.",
+    previewImage: "/images/hero-studio.jpg",
+    featured: true,
+    accentGradient: "from-[#142B49] via-[#10223A] to-[#0a0f1c]",
+    badgeClass: "border-[#D5AC65]/45 bg-[#D5AC65]/15 text-[#E8C988]",
+  },
+  {
     id: "kailash-caterers-events",
     name: "Kailash Caterers & Events",
     url: "https://kailash-caterers-events.vercel.app/",

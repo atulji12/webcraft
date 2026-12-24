@@ -8,8 +8,8 @@ import { InstagramSvg, WhatsAppSvg } from "./AgencyWhatsApp";
 
 export function MarketingShowcase() {
   return (
-    <section id="marketing" className="relative py-24 sm:py-28">
-      <div className="mx-auto max-w-7xl px-5 sm:px-8">
+    <section id="marketing" className="relative overflow-x-clip py-20 sm:py-28">
+      <div className="mx-auto max-w-7xl px-4 sm:px-8">
         <Reveal className="mx-auto mb-14 max-w-2xl text-center">
           <span className="font-mono text-xs uppercase tracking-[0.22em] text-purple-300">
             Digital Marketing Showcase

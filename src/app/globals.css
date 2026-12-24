@@ -10,13 +10,16 @@ html {
   scroll-behavior: smooth;
   background-color: #05070e;
   color: #f4f7ff;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
   background-color: #05070e;
   color: #f4f7ff;
   font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 h1,

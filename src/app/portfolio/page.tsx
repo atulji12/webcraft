@@ -9,15 +9,15 @@ import { PORTFOLIO_PROJECTS } from "@/data/portfolio";
 export const metadata: Metadata = {
   title: "Live Website Portfolio | WebCraft by Atul",
   description:
-    "Browse 12 live websites built by WebCraft by Atul across Healthcare, Dental Clinics, Luxury Wedding & Events, Fitness, and Business Websites.",
+    "Browse 13 live websites built by WebCraft by Atul across Real Estate, Healthcare, Dental Clinics, Luxury Wedding & Events, Fitness, and Business Websites.",
 };
 
 export default function PortfolioPage() {
   return (
     <>
       <AgencyNavbar />
-      <main className="pt-20">
-        <div className="mx-auto max-w-7xl px-5 pt-12 sm:px-8">
+      <main className="w-full overflow-x-clip pt-20">
+        <div className="mx-auto max-w-7xl px-4 pt-12 sm:px-8">
           <span className="inline-flex items-center gap-2 rounded-full border border-cyan-400/35 bg-cyan-400/10 px-4 py-1 font-mono text-xs text-cyan-200">
             {PORTFOLIO_PROJECTS.length} Live Client Websites
           </span>
