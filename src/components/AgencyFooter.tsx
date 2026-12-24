@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { Phone } from "lucide-react";
+import { Mail, Phone } from "lucide-react";
 import { AGENCY_SERVICES, WEBCRAFT, buildAgencyWhatsAppUrl } from "@/data/webcraft";
 import { AgencyLogo } from "./AgencyLogo";
 import { FacebookSvg, InstagramSvg, WhatsAppSvg } from "./AgencyWhatsApp";
@@ -80,8 +80,15 @@ export function AgencyFooter() {
               href={WEBCRAFT.phoneHref}
               className="flex items-center gap-2.5 text-sm font-medium text-white hover:text-cyan-300"
             >
-              <Phone className="h-4 w-4 text-cyan-300" />
+              <Phone className="h-4 w-4 shrink-0 text-cyan-300" />
               <span>{WEBCRAFT.phoneDisplay}</span>
+            </a>
+            <a
+              href={WEBCRAFT.emailHref}
+              className="flex items-center gap-2.5 text-sm font-medium text-white hover:text-cyan-300"
+            >
+              <Mail className="h-4 w-4 shrink-0 text-cyan-300" />
+              <span className="break-all">{WEBCRAFT.email}</span>
             </a>
             <a
               href={buildAgencyWhatsAppUrl()}

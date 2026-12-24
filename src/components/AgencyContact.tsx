@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { CheckCircle2, Phone } from "lucide-react";
+import { CheckCircle2, Mail, Phone } from "lucide-react";
 import { AGENCY_SERVICES, WEBCRAFT, buildAgencyWhatsAppUrl } from "@/data/webcraft";
 import { Reveal } from "./Reveal";
 import { WhatsAppSvg } from "./AgencyWhatsApp";
@@ -79,6 +79,13 @@ export function AgencyContact() {
             >
               <Phone className="h-4 w-4 text-cyan-300" />
               <span>Call Now · {WEBCRAFT.phoneDisplay}</span>
+            </a>
+            <a
+              href={WEBCRAFT.emailHref}
+              className="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white transition hover:border-cyan-400/50"
+            >
+              <Mail className="h-4 w-4 text-cyan-300 shrink-0" />
+              <span className="truncate">{WEBCRAFT.email}</span>
             </a>
           </div>
         </Reveal>

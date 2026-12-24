@@ -4,6 +4,8 @@ export const WEBCRAFT = {
   tagline: "Creative Websites. Smart Marketing. Real Digital Growth.",
   phoneDisplay: "+91 8288837976",
   phoneHref: "tel:+918288837976",
+  email: "webcraftbyatul@gmail.com",
+  emailHref: "mailto:webcraftbyatul@gmail.com",
   whatsappBaseUrl: "https://wa.me/918288837976",
   websiteUrl: "https://webcraft-fawn-eta.vercel.app/",
   defaultWhatsAppMessage:
